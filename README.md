@@ -1,22 +1,20 @@
 # SAIS Academic Navigator
 
-> Helps SAIS Dubai students explore course choices through explainable, rule-based recommendations.
+SAIS Academic Navigator is a Next.js application for comparing high-school course plans and reviewing them with a counselor. I rebuilt and deployed it in TypeScript after developing the original Python/Django project in high school.
+
+Its rules engine evaluates up to **1,728 candidate schedules** from a **57-course catalog**. Students see the factors behind each proposed pathway, and counselors can review saved plans, add notes, and print a summary.
+
+[**Open the demo**](https://academic-pathfinder-app.vercel.app/) · [Student-to-counselor walkthrough](DEMO.md) · [Screenshot gallery](docs/screenshots.md) · [Local setup](#local-setup)
 
 [![Quality](https://github.com/aldaqrouqtaysir/academic-pathfinder-app/actions/workflows/quality.yml/badge.svg)](https://github.com/aldaqrouqtaysir/academic-pathfinder-app/actions/workflows/quality.yml)
 
-**Release:** v1.0.0 — Portfolio MVP
-
-## Live Demo
-
-[Open the demo](https://academic-pathfinder-app.vercel.app/) · [Try the student-to-counselor walkthrough](DEMO.md) · [View all screenshots](docs/screenshots.md)
-
-Use synthetic IDs only. This is a portfolio MVP, not a system for real student records.
+Version 1.0.0 is a portfolio MVP. Use synthetic IDs in the demo.
 
 ## Overview
 
 SAIS Academic Navigator turns a multi-step student intake into grade-aware academic planning suggestions. Students describe their interests, strengths, workload tolerance, and future goals; the application then evaluates generated course combinations with deterministic rules and weighted match factors.
 
-The project began as a supervised Python/Django high-school graduation project, with an accompanying research paper, in response to classmates' difficulties choosing courses. After learning new tools, I independently rebuilt and deployed the application in Next.js and TypeScript. This repository contains that later version.
+The project began as a supervised graduation project with an accompanying research paper. Classmates were having trouble comparing course options, which led me to build the student intake and work through how the recommendations could support an advising conversation.
 
 The intended school audience is approximately 300 students; this is a design scope, not a count of active users.
 
