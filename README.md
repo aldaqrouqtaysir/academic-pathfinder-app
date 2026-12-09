@@ -2,9 +2,9 @@
 
 SAIS Academic Navigator is a Next.js application for comparing high-school course plans and reviewing them with a counselor. I rebuilt and deployed it in TypeScript after developing the original Python/Django project in high school.
 
-Its rules engine evaluates up to **1,728 candidate schedules** from a **57-course catalog**. Students see the factors behind each proposed pathway, and counselors can review saved plans, add notes, and print a summary.
+The deterministic TypeScript engine evaluates up to **1,728 candidate schedules** from a **57-course catalog**. Students can compare the reasons and trade-offs behind each proposed pathway. Counselors can review saved plans, add notes, and print an advising summary.
 
-[**Open the demo**](https://academic-pathfinder-app.vercel.app/) · [Student-to-counselor walkthrough](DEMO.md) · [Screenshot gallery](docs/screenshots.md) · [Local setup](#local-setup)
+[**Open the demo**](https://academic-pathfinder-app.vercel.app/) · [Demo sign-in instructions](#demo-access) · [Student-to-counselor walkthrough](DEMO.md) · [Screenshot gallery](docs/screenshots.md) · [Local setup](#local-setup)
 
 [![Quality](https://github.com/aldaqrouqtaysir/academic-pathfinder-app/actions/workflows/quality.yml/badge.svg)](https://github.com/aldaqrouqtaysir/academic-pathfinder-app/actions/workflows/quality.yml)
 
